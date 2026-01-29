@@ -1,2 +1,4 @@
 # open-source--practice
-practice repository to learn GitHub workflow
+this repository is created to practice:
+- GitHub basics
+-Repository structure
